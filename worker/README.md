@@ -27,4 +27,4 @@ wrangler deploy
 
 ## License
 
-MIT (see `../LICENSE`).
+See `../LICENSE`.

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="The PUNZI-ETH buy price against the number of tokens ever minted, with the positions from the worked example">
+<rect x="0.5" y="0.5" width="639" height="359" rx="12" fill="#ffffff" stroke="#d9d4e0"/>
+<line x1="70" y1="300" x2="600" y2="300" stroke="#e6e2ea" stroke-width="1"/>
+<text x="62" y="304" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="end">0</text>
+<line x1="70" y1="235" x2="600" y2="235" stroke="#e6e2ea" stroke-width="1"/>
+<text x="62" y="239" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="end">3</text>
+<line x1="70" y1="170" x2="600" y2="170" stroke="#e6e2ea" stroke-width="1"/>
+<text x="62" y="174" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="end">6</text>
+<line x1="70" y1="105" x2="600" y2="105" stroke="#e6e2ea" stroke-width="1"/>
+<text x="62" y="109" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="end">9</text>
+<line x1="70" y1="40" x2="600" y2="40" stroke="#e6e2ea" stroke-width="1"/>
+<text x="62" y="44" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="end">12</text>
+<text x="70" y="318" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="middle">0</text>
+<text x="176" y="318" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="middle">50k</text>
+<text x="282" y="318" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="middle">100k</text>
+<text x="388" y="318" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="middle">150k</text>
+<text x="494" y="318" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="middle">200k</text>
+<text x="600" y="318" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="middle">250k</text>
+<line x1="70" y1="300" x2="600" y2="300" stroke="#1f1d24" stroke-width="1"/>
+<line x1="70" y1="300" x2="70" y2="40" stroke="#1f1d24" stroke-width="1"/>
+<text x="335" y="340" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f1d24" text-anchor="middle">Tokens ever minted (the lifetime position)</text>
+<text x="22" y="170" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f1d24" text-anchor="middle" transform="rotate(-90 22 170)">Buy price, 10⁻⁵ ETH per token</text>
+<path d="M398.03,300 L398.03,223.64 L398.6,223.37 L403.9,220.72 L409.2,218 L414.5,215.22 L419.8,212.36 L425.1,209.43 L425.31,209.31 L425.31,300 Z" fill="#b7791f" fill-opacity="0.35"/>
+<path d="M70,298.88 L75.3,298.09 L80.6,297.61 L85.9,297.16 L91.2,296.73 L96.5,296.28 L101.8,295.83 L107.1,295.37 L112.4,294.89 L117.7,294.4 L123,293.89 L128.3,293.36 L133.6,292.81 L138.9,292.25 L144.2,291.66 L149.5,291.05 L154.8,290.42 L160.1,289.77 L165.4,289.09 L170.7,288.38 L176,287.66 L181.3,286.9 L186.6,286.12 L191.9,285.31 L197.2,284.48 L202.5,283.61 L207.8,282.72 L213.1,281.79 L218.4,280.84 L223.7,279.85 L229,278.83 L234.3,277.78 L239.6,276.69 L244.9,275.56 L250.2,274.4 L255.5,273.21 L260.8,271.97 L266.1,270.7 L271.4,269.39 L276.7,268.03 L282,266.64 L287.3,265.2 L292.6,263.72 L297.9,262.2 L303.2,260.63 L308.5,259.01 L313.8,257.35 L319.1,255.63 L324.4,253.87 L329.7,252.06 L335,250.2 L340.3,248.28 L345.6,246.31 L350.9,244.28 L356.2,242.2 L361.5,240.06 L366.8,237.86 L372.1,235.6 L377.4,233.28 L382.7,230.9 L388,228.45 L393.3,225.94 L398.6,223.37 L403.9,220.72 L409.2,218 L414.5,215.22 L419.8,212.36 L425.1,209.43 L430.4,206.42 L435.7,203.33 L441,200.17 L446.3,196.93 L451.6,193.61 L456.9,190.2 L462.2,186.71 L467.5,183.13 L472.8,179.46 L478.1,175.71 L483.4,171.86 L488.7,167.92 L494,163.88 L499.3,159.75 L504.6,155.52 L509.9,151.19 L515.2,146.75 L520.5,142.21 L525.8,137.56 L531.1,132.81 L536.4,127.94 L541.7,122.96 L547,117.87 L552.3,112.66 L557.6,107.33 L562.9,101.87 L568.2,96.3 L573.5,90.6 L578.8,84.77 L584.1,78.8 L589.4,72.71 L594.7,66.48 L600,60.11" fill="none" stroke="#4c1d95" stroke-width="2.5"/>
+<line x1="398.03" y1="300" x2="398.03" y2="60" stroke="#5b5666" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="394.03" y="54" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="end">After ten buyers</text>
+<line x1="425.31" y1="300" x2="425.31" y2="60" stroke="#5b5666" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="429.31" y="70" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="start">After Alex</text>
+<line x1="558.17" y1="300" x2="558.17" y2="60" stroke="#5b5666" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="554.17" y="54" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b5666" text-anchor="end">After thirty-one buyers</text>
+<text x="392.03" y="292" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="end">Alex’s purchase</text>
+</svg>

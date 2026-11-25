@@ -4,7 +4,7 @@ A public-mirror repository for the PUNZI Wars project.
 
 ## License
 
-Source code in this repository: MIT — see `LICENSE`.
+See `LICENSE`.
 
 ## Contact
 

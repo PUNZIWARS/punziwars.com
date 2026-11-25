@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="The 64 markets: each supply curve paired once with each support curve, labelled by collateral">
+<rect x="0.5" y="0.5" width="639" height="359" rx="12" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="364" y="24" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4c1d95" text-anchor="middle" font-weight="700">Support curve</text>
+<text x="20" y="194" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4c1d95" text-anchor="middle" font-weight="700" transform="rotate(-90 20 194)">Supply curve</text>
+<text x="143.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Lin. Exp.</text>
+<text x="206.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Power Law</text>
+<text x="269.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Sigmoid</text>
+<text x="332.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Step</text>
+<text x="395.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Exponential</text>
+<text x="458.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Hyperbolic</text>
+<text x="521.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Dual Power</text>
+<text x="584.5" y="48" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="middle">Root Exp.</text>
+<text x="106" y="79" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Lin. Exp.</text>
+<rect x="112" y="58" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="143.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">ENS</text>
+<rect x="175" y="58" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="206.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">SKY</text>
+<rect x="238" y="58" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="269.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">CELO</text>
+<rect x="301" y="58" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="332.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">POL</text>
+<rect x="364" y="58" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="395.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">CRO</text>
+<rect x="427" y="58" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="458.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">ARB</text>
+<rect x="490" y="58" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="521.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">OP</text>
+<rect x="553" y="58" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="584.5" y="79" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">GRT</text>
+<text x="106" y="113" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Power Law</text>
+<rect x="112" y="92" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="143.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">UNI</text>
+<rect x="175" y="92" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="206.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">LINK</text>
+<rect x="238" y="92" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="269.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">GNO</text>
+<rect x="301" y="92" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="332.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">HYPE</text>
+<rect x="364" y="92" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="395.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">FLR</text>
+<rect x="427" y="92" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="458.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">ONDO</text>
+<rect x="490" y="92" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="521.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">QNT</text>
+<rect x="553" y="92" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="584.5" y="113" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">AAVE</text>
+<text x="106" y="147" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Sigmoid</text>
+<rect x="112" y="126" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="143.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">XPL</text>
+<rect x="175" y="126" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="206.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">MON</text>
+<rect x="238" y="126" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="269.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">WLD</text>
+<rect x="301" y="126" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="332.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">VIRTUAL</text>
+<rect x="364" y="126" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="395.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">BERA</text>
+<rect x="427" y="126" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="458.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">ASTER</text>
+<rect x="490" y="126" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="521.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">ENA</text>
+<rect x="553" y="126" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="584.5" y="147" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">LINEA</text>
+<text x="106" y="181" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Step</text>
+<rect x="112" y="160" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="143.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">RON</text>
+<rect x="175" y="160" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="206.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">ETHFI</text>
+<rect x="238" y="160" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="269.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">JASMY</text>
+<rect x="301" y="160" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="332.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">AXS</text>
+<rect x="364" y="160" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="395.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">DEXE</text>
+<rect x="427" y="160" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="458.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">SAND</text>
+<rect x="490" y="160" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="521.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">KAIA</text>
+<rect x="553" y="160" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="584.5" y="181" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">ATH</text>
+<text x="106" y="215" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Exponential</text>
+<rect x="112" y="194" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="143.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">SEI</text>
+<rect x="175" y="194" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="206.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">FET</text>
+<rect x="238" y="194" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="269.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">BAT</text>
+<rect x="301" y="194" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="332.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">APE</text>
+<rect x="364" y="194" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="395.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">PEPE</text>
+<rect x="427" y="194" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="458.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">SHIB</text>
+<rect x="490" y="194" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="521.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">COMP</text>
+<rect x="553" y="194" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="584.5" y="215" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">PLUME</text>
+<text x="106" y="249" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Hyperbolic</text>
+<rect x="112" y="228" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="143.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">AERO</text>
+<rect x="175" y="228" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="206.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">CVX</text>
+<rect x="238" y="228" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="269.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">PENDLE</text>
+<rect x="301" y="228" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="332.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">CAKE</text>
+<rect x="364" y="228" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="395.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">YFI</text>
+<rect x="427" y="228" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="458.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">CRV</text>
+<rect x="490" y="228" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="521.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">LDO</text>
+<rect x="553" y="228" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="584.5" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">S</text>
+<text x="106" y="283" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Dual Power</text>
+<rect x="112" y="262" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="143.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">PAXG</text>
+<rect x="175" y="262" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="206.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">GHO</text>
+<rect x="238" y="262" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="269.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">USDe</text>
+<rect x="301" y="262" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="332.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">DAI</text>
+<rect x="364" y="262" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="395.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">crvUSD</text>
+<rect x="427" y="262" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="458.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">USDC</text>
+<rect x="490" y="262" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="521.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">USDT</text>
+<rect x="553" y="262" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="584.5" y="283" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">XAUT</text>
+<text x="106" y="317" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b5666" text-anchor="end">Root Exp.</text>
+<rect x="112" y="296" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="143.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">cbBTC</text>
+<rect x="175" y="296" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="206.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">AVAX</text>
+<rect x="238" y="296" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="269.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">MNT</text>
+<rect x="301" y="296" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="332.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">BNB</text>
+<rect x="364" y="296" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="395.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">USDS</text>
+<rect x="427" y="296" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="458.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">WBTC</text>
+<rect x="490" y="296" width="63" height="34" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="521.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="400">stETH</text>
+<rect x="553" y="296" width="63" height="34" fill="#efe8fa" stroke="#d9d4e0"/>
+<text x="584.5" y="317" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f1d24" text-anchor="middle" font-weight="700">ETH</text>
+</svg>

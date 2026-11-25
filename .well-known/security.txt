@@ -1,0 +1,16 @@
+# PUNZI WARS security contact and coordinated disclosure.
+# Format: RFC 9116. Served at /.well-known/security.txt on every canonical domain.
+#
+# Policy, Encryption and Acknowledgments are left out until each has a page or key to point to.
+
+Contact: mailto:charu.punjani@proton.me
+
+# This copy is immutable and cannot renew its own expiry date, so the date is set far ahead.
+Expires: 9999-12-31T00:00:00.000Z
+
+Preferred-Languages: en
+
+# One Canonical line per canonical DNS domain, matching the contracts' canonicalDomains().
+# punzi.eth is also canonical, but it has no HTTPS origin of its own, so it is not listed here.
+Canonical: https://punzi.xyz/.well-known/security.txt
+Canonical: https://punziwars.com/.well-known/security.txt

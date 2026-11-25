@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Where the collateral goes on a buy and on a sale">
+<rect x="0.5" y="0.5" width="639" height="359" rx="12" fill="#ffffff" stroke="#d9d4e0"/>
+<text x="28" y="32" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#4c1d95" font-weight="700">Buying</text>
+<rect x="28" y="46" width="128" height="84" rx="10" fill="#f6f3fb" stroke="#d9d4e0"/>
+<text x="92" y="93" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f1d24" text-anchor="middle" font-weight="700">Buyer</text>
+<rect x="404" y="46" width="208" height="84" rx="10" fill="#f6f3fb" stroke="#d9d4e0"/>
+<text x="508" y="66" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5b5666" text-anchor="middle" font-weight="700">PUNZI market</text>
+<rect x="420" y="78" width="176" height="40" rx="7" fill="#fbf3df" stroke="#e2c98f"/>
+<text x="508" y="96" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f1d24" text-anchor="middle" font-weight="700">Treasury</text>
+<text x="508" y="111" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b5666" text-anchor="middle">100% collateral-backed</text>
+<line x1="404" y1="70" x2="156" y2="70" stroke="#4c1d95" stroke-width="1.8"/>
+<path d="M156,70 L164.29,66.5 L164.29,73.5 Z" fill="#4c1d95"/>
+<text x="280" y="62" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f1d24" text-anchor="middle">new PUNZI tokens are minted</text>
+<line x1="156" y1="108" x2="420" y2="108" stroke="#4c1d95" stroke-width="1.8"/>
+<path d="M420,108 L411.71,111.5 L411.71,104.5 Z" fill="#4c1d95"/>
+<text x="288" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f1d24" text-anchor="middle">after the 1% fee, 100% of the collateral</text>
+<line x1="28" y1="178" x2="612" y2="178" stroke="#e6e2ea" stroke-width="1"/>
+<text x="28" y="210" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#4c1d95" font-weight="700">Selling</text>
+<rect x="28" y="224" width="128" height="84" rx="10" fill="#f6f3fb" stroke="#d9d4e0"/>
+<text x="92" y="271" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f1d24" text-anchor="middle" font-weight="700">Seller</text>
+<rect x="404" y="224" width="208" height="84" rx="10" fill="#f6f3fb" stroke="#d9d4e0"/>
+<text x="508" y="244" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5b5666" text-anchor="middle" font-weight="700">PUNZI market</text>
+<rect x="420" y="256" width="176" height="40" rx="7" fill="#fbf3df" stroke="#e2c98f"/>
+<text x="508" y="274" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f1d24" text-anchor="middle" font-weight="700">Treasury</text>
+<text x="508" y="289" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b5666" text-anchor="middle">pays the book’s quote</text>
+<line x1="156" y1="248" x2="404" y2="248" stroke="#9b1c31" stroke-width="1.8"/>
+<path d="M404,248 L395.71,251.5 L395.71,244.5 Z" fill="#9b1c31"/>
+<text x="280" y="240" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f1d24" text-anchor="middle">the PUNZI tokens sold are burned</text>
+<line x1="420" y1="286" x2="156" y2="286" stroke="#4c1d95" stroke-width="1.8"/>
+<path d="M156,286 L164.29,282.5 L164.29,289.5 Z" fill="#4c1d95"/>
+<text x="288" y="306" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f1d24" text-anchor="middle">the quote, less the 3% fee</text>
+<text x="320" y="342" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#5b5666" text-anchor="middle">No sale is paid more than the treasury holds.</text>
+</svg>

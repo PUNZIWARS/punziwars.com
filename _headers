@@ -1,0 +1,37 @@
+# HTTP response headers for hosts that read a _headers file.
+# Each page also carries its own CSP in a meta tag (script-src 'self' plus a sha256 of every inline
+# script), added at build time; browsers apply both policies. This file adds what a meta tag cannot
+# set, such as frame-ancestors, HSTS and the cross-origin policies.
+#
+# script-src keeps 'unsafe-inline' here because one header cannot list every page's hashes; the
+# build stops if it cannot add the per-page CSP to a page.
+#
+# connect-src allows https: so a custom HTTPS RPC works; cleartext RPCs stay blocked.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https:; img-src 'self' data: blob:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: accelerometer=(), ambient-light-sensor=(), autoplay=(), bluetooth=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(self), screen-wake-lock=(), serial=(), sync-xhr=(), usb=(), web-share=(), xr-spatial-tracking=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  X-DNS-Prefetch-Control: off
+
+# The service worker: its scope may cover the whole site, and it is never cached.
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+  Service-Worker-Allowed: /
+
+# Kill switch (checkKillSwitch in sw.js), normally a 404. Never cached, the 404 included, so a
+# stored 404 cannot hide a kill switch published later.
+/sw-kill.json
+  Cache-Control: no-cache, no-store, must-revalidate
+
+# Hash-named Next.js files and the vendored fonts are cached for a year.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

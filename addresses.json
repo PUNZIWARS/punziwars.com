@@ -1,0 +1,697 @@
+{
+  "manifest": "PUNZI deployed-contract addresses",
+  "status": "deployed",
+  "count": 64,
+  "domains": [
+    "punzi.xyz",
+    "punziwars.com",
+    "punzi.eth"
+  ],
+  "note": "Compare any address under \"contracts\" or \"factories\" with the verification record in the canonical repository or a pinned notice on the official channels, then open it on its chain’s block explorer. canonicalDomains() under Read Contract names the project domains above, not contract addresses: anyone can deploy a contract that returns the same text.",
+  "phSolverNote": "The support solver is one shared, stateless contract at the same address on every chain it is deployed to. It has no function that receives or moves funds, has no owner and cannot be changed. Open any PUNZI token and call phSolver() under Read Contract: it answers with the address below.",
+  "contracts": [
+    {
+      "name": "PUNZI-AAVE",
+      "chainId": 1,
+      "address": "0x43dB3eeBF0A293666aD1c9085E1B98c972BadA55",
+      "codeSha256": "9a543ddabee05c2f04d70508a93fa23765ccb8f6734fcfa9f43fb7a5196e5183",
+      "deployTx": "0xe33842dafb519edab04a9184f92db2fdf7b96e379dd4b4805995c8f70d00c04d"
+    },
+    {
+      "name": "PUNZI-APE",
+      "chainId": 1,
+      "address": "0xa19A0a911969CCF29e223Ae32F5c88A5E4baDA55",
+      "codeSha256": "26acb22d76fe7fa06cd9731638a39f8249f4070d733e581e80487f1d99c4ce4a",
+      "deployTx": "0xa3ac58bba568d9e4c39c6c036d988ea4e614087987d6ba16ac38512ca84fbd2a"
+    },
+    {
+      "name": "PUNZI-ATH",
+      "chainId": 1,
+      "address": "0xF4E00674B69B7c3cCD309A8cd638699022badA55",
+      "codeSha256": "046f4151c25f6b54eb96e4668b0c6bb1e96184959c4f3929d9fb20c32fbf018f",
+      "deployTx": "0xdb8f3a128b14291b4df68122f1decfdff41cc01bcd8a9579ab342c1d97dbbcfd"
+    },
+    {
+      "name": "PUNZI-AXS",
+      "chainId": 1,
+      "address": "0xA603265D994523E0F904f9d7f4D8499b91bada55",
+      "codeSha256": "eef81e8d3a760f2fe0a087b3b305d99d98d4fb0e863fe5065b9219b1e3a77c95",
+      "deployTx": "0x58ff847d82c81133a7f08683bc4d437264a0d8a77b7e2fde920fac5b695942af"
+    },
+    {
+      "name": "PUNZI-BAT",
+      "chainId": 1,
+      "address": "0x9DD13167C7488a190b55E744E464494b71badA55",
+      "codeSha256": "de173b70a63d7756e27d8b3f3773d2045059d450a26c6b05f4f6c6bc98b8a34c",
+      "deployTx": "0xe42b1dc5014cb5160378bd046d565e5937f5ddd499e58b1df3e1770b9f72fbb1"
+    },
+    {
+      "name": "PUNZI-COMP",
+      "chainId": 1,
+      "address": "0xD878DDc4b6e1E51a2d9C174688925c4e16BaDA55",
+      "codeSha256": "403ce5c4cf0431d0e585fae74f013ab5806f5aa54f4616d458d77e40292f5611",
+      "deployTx": "0xe163fdab6e41b736ff2e70105c0034aa51f6f11b8f2b714e309aee16802b3ff7"
+    },
+    {
+      "name": "PUNZI-CRV",
+      "chainId": 1,
+      "address": "0x2664DdbEAA1a179759163046008A5172d9BADA55",
+      "codeSha256": "654169b31936bade8aaa9e0ac6dce3a94773aa442fe01a9e78e274439cbbe709",
+      "deployTx": "0xfa20714555fa5739d5dd06304122eaed53c24133e80925df4ff29d6e6d729259"
+    },
+    {
+      "name": "PUNZI-crvUSD",
+      "chainId": 1,
+      "address": "0x5977644E7A3aEaA2349598D22039547970BadA55",
+      "codeSha256": "22051cbe53c449b2d48c3bbbaa5e56a01eb17d1db7ac87aac2b782683538f128",
+      "deployTx": "0xc1057c43171647ba6d60f6edeb6de5c0c59457552ba292a1f1593084e16f6b81"
+    },
+    {
+      "name": "PUNZI-CVX",
+      "chainId": 1,
+      "address": "0x130FBF7fd35054eC6a7aE2189d9F3db51fbaDa55",
+      "codeSha256": "5ab9582b42eb7cb8d0f49fe96de0a163eba5d18ab3bb7e5b9981c28881235e57",
+      "deployTx": "0xc2cb810d3c3b0cccf8b2c395be99616574f873cb8173b48d3379f1a2a0344e05"
+    },
+    {
+      "name": "PUNZI-DAI",
+      "chainId": 1,
+      "address": "0xE31B153572Ff16fdF060a0DEa69CDf5239baDa55",
+      "codeSha256": "6267a37d19038e92716bf97858c2bd2ab5ba03ebf87b986d9a9b9eb987db3578",
+      "deployTx": "0x75716975c8a0ab25d445d49e53607ce4312b4e64d4db447e3b00d74e16ba1bc6"
+    },
+    {
+      "name": "PUNZI-DEXE",
+      "chainId": 1,
+      "address": "0x928590e1dDF9495511a97Ec66159696035bADa55",
+      "codeSha256": "ab96314b84ab2453f9729ab72548e5e55079360345e4152296ec4dcf4f03cb15",
+      "deployTx": "0x2bfba41ace07efa96b0391110ebd53a312eb884c30269a3cd0fd0558d241b393"
+    },
+    {
+      "name": "PUNZI-ENA",
+      "chainId": 1,
+      "address": "0xB5454984f33Ef090eD21b0e48d805B5BdFBAda55",
+      "codeSha256": "1d18e1dbe0e511560d8ef4b96ba9ab1a2303e90d876aafd039a66a7a75208f2b",
+      "deployTx": "0xc10003f793c9720b1bd5b461b439acf675e2c1b56cd9e4d802f45ad26de80cc1"
+    },
+    {
+      "name": "PUNZI-ENS",
+      "chainId": 1,
+      "address": "0x308FF3DBEcC430E3cE27772998274B4eEdbaDa55",
+      "codeSha256": "634c448ce131ef27d35584489835d89597aae774f27fede169c0cbfc9246d046",
+      "deployTx": "0x5b0b00e0a97a62e2ba58845677f31e2d9b856261dc5634aab1a72033fdeea887"
+    },
+    {
+      "name": "PUNZI-ETH",
+      "chainId": 1,
+      "address": "0x1F217Bc708a4EFb5f484e0c710cB2bbe05BADA55",
+      "codeSha256": "b483fd45ef1f2c8317a64d80388ec4321074cbbad9dcdd5ac7b0464b775ebd27",
+      "deployTx": "0xe2b56feba4fdf7fb74d1d96df6d6e1fb8352e840c3d9e67e0ee5d4aeeebb9520"
+    },
+    {
+      "name": "PUNZI-ETHFI",
+      "chainId": 1,
+      "address": "0xa1f3D384142499E5B6Df4C6a7AEb58097abADA55",
+      "codeSha256": "ba948ed2b863b9bf410b2e3a3bdd030d6af6e1fc21812ef50b8f697e07768e9e",
+      "deployTx": "0x1f617f30559dec3f4864f36eaaa92116d566a2f45cca73763684155f9ef2e9d2"
+    },
+    {
+      "name": "PUNZI-FET",
+      "chainId": 1,
+      "address": "0x7751c3fAC2C3212628eEDb11C2abB098a2badA55",
+      "codeSha256": "0555ed6ab86eb2d702e61e0c11e57fccf3ed50eeaf08ae93e241f659f67df672",
+      "deployTx": "0x1ccc36bf8ee737b6a5122e42105732f9d39842a2c249bfdb3cbc4502d84b5ebb"
+    },
+    {
+      "name": "PUNZI-GHO",
+      "chainId": 1,
+      "address": "0x3DE3E5ee56EB1D5aA43110FCb1a95c8ca8baDA55",
+      "codeSha256": "e6706ced2558be807134466417556b3c1af4315f2aaf29e60fe5809cf7a0b62b",
+      "deployTx": "0x0ec647466f8803baf31637de9de1d3ef35ccd1a2d6e5112f0e6386269eb7487d"
+    },
+    {
+      "name": "PUNZI-GRT",
+      "chainId": 1,
+      "address": "0x16Ff3E1Bcd11a7C3237d566D41E8f33E2DbaDA55",
+      "codeSha256": "ad477a8f82275e92ca4cb3f85e7c130b1ce7e490d74066eb9fb25efd75600a0b",
+      "deployTx": "0xadad193e70bc34adf4a94a2c2cd91614c7f4c03ce7194e240a868ee9538e8482"
+    },
+    {
+      "name": "PUNZI-JASMY",
+      "chainId": 1,
+      "address": "0xF5536084B7d3042390108Ad90AF0935Fa3badA55",
+      "codeSha256": "e467371ff1a332a5f3e3c1a5a2c198f9cd922608401a3346a616a2717024742c",
+      "deployTx": "0x95054424f95b8c3b1e267e169a09c9a1347e150a79e169b30b855419e41c4791"
+    },
+    {
+      "name": "PUNZI-LDO",
+      "chainId": 1,
+      "address": "0xA15166D2e1001e4A8D97C97cf9AC447dB7badA55",
+      "codeSha256": "80979a560870b93035c5c3de9c0b040c2dac82fd2f87d1f131506344c5c105ba",
+      "deployTx": "0x32894564e0c9801e2714235d483b9db863d6218de009ccc461a95f7e7f93047c"
+    },
+    {
+      "name": "PUNZI-LINK",
+      "chainId": 1,
+      "address": "0x66a4362c273ABc8d75E54567bA1D890237bAdA55",
+      "codeSha256": "41a9112e4570ef9263a9ca65aac7a331cc5cf86cbd087260cada3ac1cf09b31c",
+      "deployTx": "0x8584c9edc61d68b7535998cb91a0d1d6a1a2b09d4c1026510e9ed8b07c7cda2f"
+    },
+    {
+      "name": "PUNZI-ONDO",
+      "chainId": 1,
+      "address": "0xdD45Fad9abD11154EE8595B630b7164084bADA55",
+      "codeSha256": "90d5d2adfae990c39769c159bf738bae9f839a1d8fc0ac49ca792db7affcd00a",
+      "deployTx": "0xe795bf43e104e2617e4c4224acd5451ccb8f378216e31d996940ebdfe2f6ffaa"
+    },
+    {
+      "name": "PUNZI-PAXG",
+      "chainId": 1,
+      "address": "0x369074C717Bf1DAf54c568F1CDeb3f8D2abada55",
+      "codeSha256": "90dc91bcf88e72eb8bfecba890d15cfbd0b51818ed145f8effdec5e077c82aee",
+      "deployTx": "0x7f1fdae0b0b3bc690c7320b99e2bfc9737f1599a8c3992075a140c872724514e"
+    },
+    {
+      "name": "PUNZI-PENDLE",
+      "chainId": 1,
+      "address": "0xE08E1D62044B47436c1B768C07d1acb7b3bADA55",
+      "codeSha256": "bcc6ac43d8f02c90dfd6ea54edcf1b2e23b852da4929690de5847a1b9e7263d2",
+      "deployTx": "0x4340db73934079febed21ce6cfbe5295819f5bad4a6d6f45d7697190e7ae0496"
+    },
+    {
+      "name": "PUNZI-PEPE",
+      "chainId": 1,
+      "address": "0xe6f24A35afCd54a9f995EFe7D7b4792fDCbaDa55",
+      "codeSha256": "d778d7aa61c7ea30a463a479c2737ef8073420c82585fd66e27252f9ed63e527",
+      "deployTx": "0xe2e23cf19654dce55554f406dcd619ac07104ed48e196de9803d4954f7f3d8fd"
+    },
+    {
+      "name": "PUNZI-QNT",
+      "chainId": 1,
+      "address": "0xA3839d81a746021b6d1d9E66E8b52F578dBaDA55",
+      "codeSha256": "7fb4737f4ed43f80538c54065f0bae2c2f3159c49bf94fc7dabc32c57d26feb4",
+      "deployTx": "0x4b3140d48aca1d498932fe53459dbc534e1917473e39d7762d9bdbacca6e4fb4"
+    },
+    {
+      "name": "PUNZI-SAND",
+      "chainId": 1,
+      "address": "0x5e6decE7B831CFd2bdfa28e01C8754b9f3bAdA55",
+      "codeSha256": "f6405e2fd1a68fc1892e9dd88b36e4542427d72965edc284d26faf193d95ca5c",
+      "deployTx": "0xd52a377eb2302e2f186b2b2ac72b8508040f185e809d5ca5d4537adca5e3041f"
+    },
+    {
+      "name": "PUNZI-SHIB",
+      "chainId": 1,
+      "address": "0x9566aA00e0067311462F1A815529DCCD1aBAda55",
+      "codeSha256": "484145775a02eebfbed0b504daf3d6c88f2fc1956d991ff7ea2e3e900df459fa",
+      "deployTx": "0x440357e5815a7edf2567efa5788ed93fb681f9369e600a061916eb80837c11a9"
+    },
+    {
+      "name": "PUNZI-SKY",
+      "chainId": 1,
+      "address": "0x505D9B85b6e09649466abC52eA1f91fe53BAda55",
+      "codeSha256": "ceb27ddec2b69e565e3c458231a4f395ad52e6614e01c13b3cd90516f14d8200",
+      "deployTx": "0xc0c9f2f7a1a422c6daafe951f6a81679cdca6cfc01eea450ea7227637009828b"
+    },
+    {
+      "name": "PUNZI-stETH",
+      "chainId": 1,
+      "address": "0x38d4A417eBb43EEB6F45dD8a08248f1Ea7BAdA55",
+      "codeSha256": "14b105d1a7017907c3dd4bf78885605cbb81ca1aba28ae7ed3504c7e4d0649da",
+      "deployTx": "0xee20cb50023281c230e1d54c55fb16dd3972852a34902de14e9b70fb05b1953f"
+    },
+    {
+      "name": "PUNZI-UNI",
+      "chainId": 1,
+      "address": "0x960081889915A364e6c69D383890c7AE1BBAda55",
+      "codeSha256": "86bed90e6814b16b1c886cd999a8ebb48633484be62b2041ae7a6f1fa709ffe0",
+      "deployTx": "0x9ab2f08bb9664a39d71ab3c1d2f6ab68a5a3c10e5003666453034e5cac816fdc"
+    },
+    {
+      "name": "PUNZI-USDC",
+      "chainId": 1,
+      "address": "0x4E5f6071d97FB5cd683411bFf7C6ab4637BADA55",
+      "codeSha256": "8d9269215963a4c1e86cfe3859e0b27d815abcf718c2a81e1b240971b6f3aeae",
+      "deployTx": "0xea24af0840673998de25d6b70af62ebc02a62edfa939e1a5f0a24040c5f6fa02"
+    },
+    {
+      "name": "PUNZI-USDe",
+      "chainId": 1,
+      "address": "0x9C87C3D96E64ebC5c8b8571986304E1cD5bADa55",
+      "codeSha256": "a336b541824ea0ffd271f0651a555f630cb3f548c86750738a93eab1b1065a2d",
+      "deployTx": "0xc9ca4faf44f16fd5220fd38691ca630b6375e7a683e6eb2ea02b72638dfe6df2"
+    },
+    {
+      "name": "PUNZI-USDS",
+      "chainId": 1,
+      "address": "0xF97d6Ee15353dFB543F82132295a99AC62BAdA55",
+      "codeSha256": "4abc9f3b31004aceea18bc886a143fde74b966ef14cfa240b06b482997de586f",
+      "deployTx": "0x14e86d321f16adb7ad33d007afd94c11f7674101c4223aa7b4a706d42ae84069"
+    },
+    {
+      "name": "PUNZI-WBTC",
+      "chainId": 1,
+      "address": "0x858DA1B54442092df3562aD5C27781a445BAdA55",
+      "codeSha256": "cc9ad32425a249f78dcf5f54cff5b68ed7b3f6afdc9d8dda6ee5bfbf2dadba6f",
+      "deployTx": "0x6aecb1651d6ddf1c027199b64562662fc09ea9f15057afadb0cc85db1cb7fae6"
+    },
+    {
+      "name": "PUNZI-XAUT",
+      "chainId": 1,
+      "address": "0x602B3E7dF6179565aF6Ca5f0c53d56A303bADa55",
+      "codeSha256": "973dc59d633ef2dcce60ed32c5b740ea42fea30d851c96f2cfb18bd3cd337b2e",
+      "deployTx": "0xea5ba6e17e53d880c8c912101104d2b7781a47bb15ee970c32761aa268e0aac9"
+    },
+    {
+      "name": "PUNZI-YFI",
+      "chainId": 1,
+      "address": "0x254a073b6A7951A5154544590d5c98115aBAdA55",
+      "codeSha256": "36f94dda3275d4c5fb83fd807ca94d43c3c50d974abc251eb0e7232034327e2a",
+      "deployTx": "0x59879d6a575dacc21c20318c75402d0db7dc6db1529d26479dfd9e329bf96f93"
+    },
+    {
+      "name": "PUNZI-OP",
+      "chainId": 10,
+      "address": "0x3bEd315ddc56700F55b24810c96bE426b3bADA55",
+      "codeSha256": "fa687a290c182518967613e087c943870869abf4419ebf6f8cc10ad138dcbc6c",
+      "deployTx": "0xed32c65de89f0d20b6eaa1fb1ec0872b459d390544b9c0d1203926a4ec39f5b0"
+    },
+    {
+      "name": "PUNZI-WLD",
+      "chainId": 10,
+      "address": "0x5e2659344981790C5A6a108351256B18cFbADA55",
+      "codeSha256": "7a9b09953417dcdffc1f81929791a4309bed4ebdbefb3540112a8251ee7ed8a4",
+      "deployTx": "0x144f4c099c714f280546560ca0e43d51e095f7fc06c75b3f56cc252910e1343e"
+    },
+    {
+      "name": "PUNZI-FLR",
+      "chainId": 14,
+      "address": "0x4E0F70dDC3b507Ae69DdA9448574153F28BAdA55",
+      "codeSha256": "8ffdd0214e7fe33ff0e59495032062e91bfcdfd29f6a8145949da6b5caf33460",
+      "deployTx": "0x7b2d56fd95f944b1cead292f91779eac36ce4ea4ae47e53b2d19aedd72bbfe7a"
+    },
+    {
+      "name": "PUNZI-CRO",
+      "chainId": 25,
+      "address": "0x7550d98b42311CC33c5866a6c83fCAc2d1BadA55",
+      "codeSha256": "7f0e214d6616edb5f8d44df69b8a01ec5e1c0230e4d2ba4890844ec8f99b08d1",
+      "deployTx": "0x8f92c930d35d774210e013b4cf87736cd7f07ae11843a17c36a9ff7bb9fa6036"
+    },
+    {
+      "name": "PUNZI-ASTER",
+      "chainId": 56,
+      "address": "0x4A39C0Ef9ec68fF2f3325d90c4d0bC7e60baDA55",
+      "codeSha256": "9578d1476f6faa7c4a1dd2e4b1a83ebc643115fbcfc44f60b7e98afd446b57ea",
+      "deployTx": "0x506ab743ceaad988fa5c31ec0894050e57b378ae490b3de46aab6e7e3eb21ac9"
+    },
+    {
+      "name": "PUNZI-BNB",
+      "chainId": 56,
+      "address": "0x8349Ea1d18730476a72808E216b4a5C8a7BaDa55",
+      "codeSha256": "59ee3c30046e7c7d0a02d8737a5b83ca4f3633193d22192fc5818d8c7172cbb9",
+      "deployTx": "0xf76888bdc30cca384ba0916d1f22bf2d0b4945c4feabff341fbae92ba1843b7b"
+    },
+    {
+      "name": "PUNZI-CAKE",
+      "chainId": 56,
+      "address": "0x24Cb81517ABccD3838eD25aAa8C3B0ab9abadA55",
+      "codeSha256": "9cab3408c0ef28ebe7d8571d7aae6df9c260a0fa49c6fdcae25be8fe9551fdb4",
+      "deployTx": "0x1e4ea54974886d1c6568ecb774324d78a8072c632983b560b1ac3dc64ad563c3"
+    },
+    {
+      "name": "PUNZI-USDT",
+      "chainId": 56,
+      "address": "0x785729B0FacAa0a9b47122984F891d3cd7bada55",
+      "codeSha256": "2547b2b1c0f4e84c4674a0724d5fdd3e1316f6b8f02d7e5f437fcdc3d520d435",
+      "deployTx": "0xc170e4f0f610b7c555a3e65dc07664201fa9dd4600cd5ca912a0e047a4d4eaca"
+    },
+    {
+      "name": "PUNZI-GNO",
+      "chainId": 100,
+      "address": "0x81448004691A1Cb4bD3221A648597fF69BBaDa55",
+      "codeSha256": "66c949e1dfffc0ea4ba00c406d5aeac13f651ae9c43d94c3114e793ef86f7667",
+      "deployTx": "0xcc3e1846306ad09ba32ccff58e067d78be6a09d99d877fa3013a216911b43475"
+    },
+    {
+      "name": "PUNZI-POL",
+      "chainId": 137,
+      "address": "0x332bAb539cF598c83b466c53688691840eBADa55",
+      "codeSha256": "a4133bdac09736845b898ac833810eb1325647f785f1e2efa26d57c4b93063c4",
+      "deployTx": "0x4bf9464d61ba9841648ee762996a5d4f2069721014253a4387b3f6a98f74188b"
+    },
+    {
+      "name": "PUNZI-MON",
+      "chainId": 143,
+      "address": "0xE56b91FEC4d59A67e19C44A43C95D1E45ebaDa55",
+      "codeSha256": "c10ec5b20edf678fd52363d25d9bb3f9b10aa35e06356787c35af899169a6919",
+      "deployTx": "0x4a0626affbb21a5942a1969d6ad0b2e2da6e5d6030eeeec37be26acfb49ea86f"
+    },
+    {
+      "name": "PUNZI-SONIC",
+      "chainId": 146,
+      "address": "0x65Cc13909d684055CEce96F3246418c66dbadA55",
+      "codeSha256": "b05320790ed6a0a8e3b15f3cdbff1158361b7622698a540c1ea6632842598493",
+      "deployTx": "0x149fe5a5a5996e4a013bb7e8feef54e12d711f864a4cfe1a7c444c5ca60077a5"
+    },
+    {
+      "name": "PUNZI-HYPE",
+      "chainId": 999,
+      "address": "0x6c4759Aaae63588B40B72829b69e247998BadA55",
+      "codeSha256": "164230fac5e373212ff5c88c48afd97604915c1467e7661855f2ec008aa164ff",
+      "deployTx": "0xb38c904e7628de23c792531a9a72857aa87fffa5185e6e8c758a9a6dcbca665c"
+    },
+    {
+      "name": "PUNZI-SEI",
+      "chainId": 1329,
+      "address": "0xBD99f1007a56B3DE55d3717E15fE68589eBada55",
+      "codeSha256": "e71f3126a43c9b2a7a4a1df5f6be645e7e703c3457e24d8c29ab3f8a9b55c37b",
+      "deployTx": "0xb74c21f407d4bc9f797787533ea7028be3ba6a70c09881bc3335eca5cb167660"
+    },
+    {
+      "name": "PUNZI-RON",
+      "chainId": 2020,
+      "address": "0xceE684d9196cbC237F75F00a2F1Bf264dBbadA55",
+      "codeSha256": "b8f4b35e7bb92a679f5765d10e6c202ea8bfa2ae40248c000cf76b5e9e234f17",
+      "deployTx": "0xa7eb9a32c681ddaac4439f961cc36b77e885fa57f3c31edd560697e76332da84"
+    },
+    {
+      "name": "PUNZI-MNT",
+      "chainId": 5000,
+      "address": "0x2BfDcE8FEf5bb2834b00869B3b3b2d9222baDA55",
+      "codeSha256": "ea461d391c15803046687891c636363337ec92da7d11ec8574332bb91a8488c2",
+      "deployTx": "0x26f883363e1c7c5663069b700529126043fa985cd689901bae73f7a16c5d0af1"
+    },
+    {
+      "name": "PUNZI-KAIA",
+      "chainId": 8217,
+      "address": "0x45C6AC2ac72F4c6114BD598DbA0adC5362bAdA55",
+      "codeSha256": "bbb804ac74b2a6afe3687baad8116eab193a2dd08eb6db58538c5aacb733373e",
+      "deployTx": "0x14229808d9f9b6164b047af281f3f4b52f74ff915d6732d12fffcdc0bbfc9e03"
+    },
+    {
+      "name": "PUNZI-AERO",
+      "chainId": 8453,
+      "address": "0x328D6ce28ad4dC22D0cFF44b28aF7f5d02BADA55",
+      "codeSha256": "c4afdee4db38fb0e7b15821915544a3762becfd1dc8b30fa7839d1dee3606f59",
+      "deployTx": "0x338a53608c75f1373167f566d81e443623a26d1dadffab3f980e72e25d507260"
+    },
+    {
+      "name": "PUNZI-cbBTC",
+      "chainId": 8453,
+      "address": "0x3875464d3A9d463Cef515EE24E97f6Bff3BADa55",
+      "codeSha256": "49d7a13f390cdd60dc2a2e120098631a1e9a0922836d8d7384f59a58b635176f",
+      "deployTx": "0x6ac02ec99d9e82d3d9173e6195ef4cba6e1cb5c75db67d3c6894600e6eaefd53"
+    },
+    {
+      "name": "PUNZI-VIRTUAL",
+      "chainId": 8453,
+      "address": "0x4191Ca6d34eFaE00c7CA8f85A366C7B5F2baDA55",
+      "codeSha256": "69aa5ec488c9d03a643db537848efeaabe532d08a048a81e2880579a1afddac8",
+      "deployTx": "0xce15d1d9c71d73a480734226b7779a7f1fc45dd46b5467e4c4b4f49721bd4cbe"
+    },
+    {
+      "name": "PUNZI-XPL",
+      "chainId": 9745,
+      "address": "0xf8826b68970dcE401BA7Fc3cc883E5D8aDbada55",
+      "codeSha256": "5e0b38063a411f64cef1f232a0040550cfa116a06cea225fa3b4efb954bcbef4",
+      "deployTx": "0x95c0c769d9fe2d90b7358bd0bf5ac0c05fb056a87f6edf1e7357daf8e6f02817"
+    },
+    {
+      "name": "PUNZI-ARB",
+      "chainId": 42161,
+      "address": "0x9118707e9CC4C52b6bF4C3Beea6676dCddbAda55",
+      "codeSha256": "17a4e66e9174473bff9c6836c9006264d4a153c4102ee78d2776a19b9228b1cd",
+      "deployTx": "0x5c13400db57a68ae2ce7e1f5eb35858f5a2283d862b3466f3506cd68ebe4e729"
+    },
+    {
+      "name": "PUNZI-CELO",
+      "chainId": 42220,
+      "address": "0x91cA9E769EB352e357262df69E97bc5ee2bAdA55",
+      "codeSha256": "ee771de85ad311c33e7bb2bce642d8fc478ddb717d9e77c61e996e3f655ea612",
+      "deployTx": "0xff11a1064b58da5fa037489eeb020442ebf547e969f2a47ca8a9b335d9e0cdbb"
+    },
+    {
+      "name": "PUNZI-AVAX",
+      "chainId": 43114,
+      "address": "0x56861a48dF5014d080BaF21E412F0D7AbBBAda55",
+      "codeSha256": "c93d9290a3529c90fbf648d2f32d60a50f3a27458c8c885ff41b0902b47891f7",
+      "deployTx": "0xab813f9fe2d2c3f342d98e4fcef2ee041b276b69660b613221a84b2385668d14"
+    },
+    {
+      "name": "PUNZI-LINEA",
+      "chainId": 59144,
+      "address": "0xb7c89A4f625F19854dfF1404493AE84E78BadA55",
+      "codeSha256": "d06246dff0279be3cbe6093a6edfc30f7783cb85ea4792a9c498e0625440b41b",
+      "deployTx": "0xeb4fd33caa245fc7506a759f0610968d9758d2c9a28f4a00798a4fda9d2faee4"
+    },
+    {
+      "name": "PUNZI-BERA",
+      "chainId": 80094,
+      "address": "0x05D09346f79cAe46196c3BbFF0D901d43cbADa55",
+      "codeSha256": "6fe864541b049b5a5fffa27cb5356661d77569fdc9fbf25e00538e9a681871d1",
+      "deployTx": "0xfd8d68069c2cd97983d252d4697b38be507869c67a3092eb0233cd8bde572be1"
+    },
+    {
+      "name": "PUNZI-PLUME",
+      "chainId": 98866,
+      "address": "0x8B8C4f748f4e250C103f32003463b201c0baDA55",
+      "codeSha256": "d47068f316542c224fdc7e96c732c2f47424d4d5bcc1583392d2b874b33d0652",
+      "deployTx": "0xa8cdab2eb671bc0aa2f915b475d5234ccc48e2f4b8423ecdb19bd5fcfd31f95a"
+    }
+  ],
+  "pending": [],
+  "factories": {
+    "1": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "10": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "14": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "25": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "56": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "100": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "137": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "143": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "146": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "999": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "1329": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "2020": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "5000": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "8217": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "8453": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "9745": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "42161": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "42220": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "43114": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "59144": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "80094": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    },
+    "98866": {
+      "native": "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55",
+      "erc20": "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    }
+  },
+  "phSolver": {
+    "1": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "10": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "14": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "25": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "56": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "100": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "137": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "143": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "146": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "999": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "1329": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "2020": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "5000": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "8217": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "8453": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "9745": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "42161": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "42220": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "43114": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "59144": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "80094": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55",
+    "98866": "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55"
+  },
+  "hashNote": "codeSha256 is the SHA-256 of the bytes eth_getCode returns for the address. Recompute: cast code <address> --rpc-url <rpc> | sed 's/^0x//' | xxd -r -p | sha256sum",
+  "factoryCodeSha256": {
+    "native": "768b288fe75c845bd2a57df3a0447e57e8da83679f4cb8b6c56551de0b01efc8",
+    "erc20": "43d30a0ec79d535eb35c7824d5ada5665382e481d23491925e36c906ab095734"
+  },
+  "phSolverCodeSha256": "64362c24073d44f6485748363553c989a6784133e5deab7b4b1914501a276900",
+  "factoryDeployTx": {
+    "1": {
+      "native": "0x9fd13d6dbcba87e59aeb4a1fa54f65eea298df561c8ed1515854b20e38a6f02f",
+      "erc20": "0x797ddec4e8396166c579314dffaef62448017a6f38777ef9fe69faa8fa1a2c17"
+    },
+    "10": {
+      "native": "0x28355533b0a798741522ca0e676e4e4ee5111a9a49693827401617d32b4fba53",
+      "erc20": "0xc663a4560feeaba6d52bf7abea8dcd0f480298b6513283e237e13b773bd583c3"
+    },
+    "14": {
+      "native": "0x28f8576e0bd6e03cc6b92226c26fae10da3148abd8368f5e96928f135c878d9f",
+      "erc20": "0x9e3ddc130e5f921fa6eb6a8dab30a52fbfc0e97bf23e66f20f653f55b348e123"
+    },
+    "25": {
+      "native": "0xb5ce17167bae54bd6a6721b5fe1623a7f9ac63dd519066ac24b9e45d6da8eb08",
+      "erc20": "0x938ad83b4efa1a5072add9ec89f79476efa4c73282a174576afda607d7e03b30"
+    },
+    "56": {
+      "native": "0xa316ed03464a7a57d81d41dcc3e27db0442c7932c67bcf195ff16639bb5418b8",
+      "erc20": "0xa940545dbdb7b5ff7782529f02b266ea48427ced4ac1fa18a42d934f3e945318"
+    },
+    "100": {
+      "native": "0xf80625f431f86db3ad5c85e902be014ba5589dfa19476a5fd4df3602948a8012",
+      "erc20": "0xdca01efc63bed095e56c3087316aaa9be3632d00c4dcb0d78f63cb13248b29fa"
+    },
+    "137": {
+      "native": "0xaeaae772491e2f10d26a258a9dfcb856dd06478d578aeac4a487625c37e93fe4",
+      "erc20": "0xe2512327d8ddf599dd96a556d67b95387f4a2a38f46d2243fa9ba02a6ee90a93"
+    },
+    "143": {
+      "native": "0x5292827744fe3de43534f48e4378d8dddf5e624dd82d3e302c183d951ae15347",
+      "erc20": "0xba83e0693027d51045a4c93bad68ab0781dee8ac99fe7bb3b5e59db795b6bdae"
+    },
+    "146": {
+      "native": "0x41665586bd61a3f286797ae72c07e4f8e3082e1755c3d46faf7e3c5b720837f6",
+      "erc20": "0x8a0874e7a31a5c7e401fe7f396d8a2b519fa0908af54bab4f12e4df7e6d7c8c1"
+    },
+    "999": {
+      "native": "0x3bd1a890ebe36a46deca5efe7be5d21f7a968b9dcfe071406b6ac82b40034998",
+      "erc20": "0xdc3e20021453d47053e814fa718350378d1013fbebace8f19ced8376b4c16ca0"
+    },
+    "1329": {
+      "native": "0x2d0c46cd550163b746ffcd411c27830eb3a4470f2190b2201edcdfacb2bdc370",
+      "erc20": "0x80f8620ec9d69bba4c30adf73ea8e670984909735748e889d24d6534b6275fd2"
+    },
+    "2020": {
+      "native": "0x38bbc374f30a39977535e79557201a72649ac5c96ff0c7eb1a22eee5437e6ab0",
+      "erc20": "0xbe2bb2c44d012fb5cb73243afea9e8b475db94fa77993bd1a492633231ff16a7"
+    },
+    "5000": {
+      "native": "0x7aeac8c9649f6c6a962704b2c29173d54519eb9c28dc70ac1b26bfe9e03e7e62",
+      "erc20": "0x6b1463db4b776cde8201bfb3a85be65cb2b024d46feb1059c62471c7e391b866"
+    },
+    "8217": {
+      "native": "0xc879cfd9f254743b64fbca9dfb6ddcda9ff67735b9837de84dfff5f088e3384d",
+      "erc20": "0x312b698b81a18c7dfc0a9a6ccd31f24e1e50528739ef5a09b0c9d3895c13fb2b"
+    },
+    "8453": {
+      "native": "0x673c9e88b823741c376889ad311bfbb68bd0e2f28350bfb14364434139213191",
+      "erc20": "0x1b159db2b8846de6b31c1ad41951473c00b65fd8a2e9d908774f8a816bb43fee"
+    },
+    "9745": {
+      "native": "0x704363dd00bc682a268a284aa52c8f943ab7b3bb09d66ea8ab6d0c7a47645ac0",
+      "erc20": "0x5070c11d406999c5d68de374fbb7614613cfeefd190bcebece9bbf2b0ddec103"
+    },
+    "42161": {
+      "native": "0x587087e811f2397e0ef246bf60b0e63c7dca1f8e83305006df16dd5e18d7e6b6",
+      "erc20": "0x290b53cb884c43d391d3de59a46ed7e848377571959c03a4f3f8e52571741ade"
+    },
+    "42220": {
+      "native": "0x6ba2444bd678085c2053dd024fde432aa5843d2ff04f1cdf2ae544ea78fe689c",
+      "erc20": "0x569e88da7a82615e8f9ffc2e04c94b3c3eec6b85857a7f2e094e15f11d906c6e"
+    },
+    "43114": {
+      "native": "0x27710b182ac939cde82147970f085610148d402989e0148446d5dd4c0ba17147",
+      "erc20": "0x2570a0f681a9adf58f61d7de52d76f50e39ebe67fbaeff9590fdbd6e11f92b8b"
+    },
+    "59144": {
+      "native": "0x93e73e3c79450e819284ce1c0333420d4165434cdb87bc1418769ee7d920173e",
+      "erc20": "0x45af6a4f37dc5f9faa404469f06b0855d6adbde16472b29eea120fc3fa2c6e2f"
+    },
+    "80094": {
+      "native": "0xb9d13e0c3611ecd0a4cb41d737a2fe3236324df88513c0aa3819aa06922694ce",
+      "erc20": "0x7d582b2698b2d2c852fc927b913418ba01e639b6382e135cb738679711c75c79"
+    },
+    "98866": {
+      "native": "0x9ca71e0bb3c4b0efdd06b746877ec6c8f6d9d0166f426830f7ad4e013cea3fdf",
+      "erc20": "0xc066ed28f0e5863edc6b26b15aafef928e421af5c0176c77d469bae96930b8a8"
+    }
+  },
+  "phSolverDeployTx": {
+    "1": "0x08c2b3bb79498c6dac30f593f08604ef9ef633b67b72d7906d97c213b07c66e3",
+    "10": "0x2e3bed9ff69e06b95a6db338b37a9729576f260aa4155af11c36bdd6e3f4f427",
+    "14": "0xddc123b15ab4dbf02cdbc02e8dc673c6a68842d312606e56e0daaf3d95ba2c44",
+    "25": "0x3671b8e854860928202105011204cd71437a8abca41bc2566933c573dc94194d",
+    "56": "0xf71322b9a6e3ea8498b7b180a17dda83aaa9b9c3ba95f2b8ab73953921b66251",
+    "100": "0x7d95654d447ec40c2c67d8e1e7dac639983d24679d3036ca7ad305bf5719fcb4",
+    "137": "0x33281eae967ff0c2e8030a16d3846e7e8d002c4a8ed8222bb52ee5a69e660ce4",
+    "143": "0x8320f3c357a49fef9c65a9efe52b55ad50750eda9ac6e796b359560b7509f786",
+    "146": "0x10a2bb761d7dd596499c93e2ccc9f1a6f2d2601f996c00fbe59ba1cc3ae92c21",
+    "999": "0x93471f4b845cd54fa4ebbb18190ea9a934fb191d301c616fa4c9a68d655037a2",
+    "1329": "0xc419df456514f3a738c23d7fbe4f8ad0451fa298d04c86a165b555affa64b200",
+    "2020": "0xd9cbcbae16fc662bd866044b44d41c5a5cbd71dacc6430d5f0e212b413d07837",
+    "5000": "0xb25bbc3b40c1ed5eed913f44057a6c6bdbd733e18f1e764a36e02d9ac6efbccf",
+    "8217": "0x2f93ae5e3218b961dcb859cdb522b2e49cd10ca203eab806d2688eff73133fb2",
+    "8453": "0xa7c5f2d5aa59fa9c85e9171ea4a3af878dcd824226a372747a6cbaacf0ffb58a",
+    "9745": "0x3498d5c7b54a17704f083489cece8d2eeb6240638562c0a7889e6a6fadfd8fb6",
+    "42161": "0x4ecf0fab1f9b330be320b2e04b4c9af3e8580d1974bdcc6839211295b43031d8",
+    "42220": "0x3f0d1efbbf95e12bca4bb8c19d1b4890288f1c3683a2d8c0edc678489538958e",
+    "43114": "0x9a37f6bceeadc48d715912236334d64cf432e754e6024bfd49d1d8fb14e39255",
+    "59144": "0xce1342a7ca7ce8c50b9e25508936b450ca5a1bdd8304c9050db102cb49118cf4",
+    "80094": "0x7d073dcb18b0dd7edf53c192980fa53f59ae70a1273a2fa9e4fcda4af92b27fe",
+    "98866": "0x7dbc17def49b5a5f908fd3c7cc49f7cecd8f458f32e3ac9a3e42fcc6416d5eb8"
+  }
+}

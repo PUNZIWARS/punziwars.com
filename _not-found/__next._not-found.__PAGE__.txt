@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1jkx694zp-bd0.js"
+4:"/_next/static/chunks/0gv-5w_4e1iby.js"
+5:"/_next/static/chunks/3l1v3d2-izs4z.js"
+6:"/_next/static/chunks/391v90oinex0f.js"
+7:"/_next/static/chunks/3fym-pb1i8112.js"
+8:"/_next/static/chunks/3e5hl0zcjf59b.js"
+9:"/_next/static/chunks/2b-2ywhy-3fhj.js"
+a:I[39756,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[37457,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+10:"/_next/static/chunks/2niesp_sr55sq.js"
+11:"NotFoundRoulette"
+12:I[90870,["$3","$4","$5","$6","$7","$8","$9","$10"],"$11"]
+13:I[22016,["$3","$4","$5","$6","$7","$8","$9","$10"],""]
+14:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$1a"]
+1c:I[27201,["$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+d:X
+d:C
+e:X
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"max-w-3xl mx-auto px-4 py-20 text-center animate-fade-in","children":[["$","$L12",null,{}],["$","div",null,{"className":"flex items-center justify-center gap-4","children":[["$","$L13",null,{"href":"/","className":"btn-primary px-6 py-3 rounded-xl text-sm focus-ring","children":"Back to Leaderboard"}],["$","$L13",null,{"href":"/trade","className":"btn-ghost px-6 py-3 rounded-xl text-sm text-zinc-300 font-semibold focus-ring","children":"Buy / Sell"}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2niesp_sr55sq.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$e"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0a0a0f"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page Not Found | PUNZI WARS"}],["$","meta","1",{"name":"description","content":"64 cryptos. 64 bonding curves. 64 PUNZI schemes. The leaderboard tracks them all, live, on-chain, fully transparent. A mathematical game and experiment. Long live the PUNZIs."}],["$","link","2",{"rel":"manifest","href":"/manifest.json"}],["$","meta","3",{"name":"referrer","content":"no-referrer"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","link","5",{"rel":"canonical","href":"https://punzi.xyz/"}],["$","meta","6",{"property":"og:title","content":"PUNZI WARS"}],["$","meta","7",{"property":"og:description","content":"64 transparent bonding curve experiments deployed simultaneously across 21 chains. Each PUNZI runs a unique supply/support curve combo. Who will dominate? The war is live."}],["$","meta","8",{"property":"og:site_name","content":"PUNZI WARS"}],["$","meta","9",{"property":"og:image","content":"https://punzi.xyz/social/social-hero.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"PUNZI WARS, The King of Curves on his throne, 64 crypto logos swirling"}],["$","meta","13",{"property":"og:image","content":"https://punzi.xyz/raccoon/raccoon-hero.webp"}],["$","meta","14",{"property":"og:image:width","content":"1024"}],["$","meta","15",{"property":"og:image:height","content":"1024"}],["$","meta","16",{"property":"og:image:alt","content":"PUNZI Raccoon on his throne, The King of Curves"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"PUNZI WARS"}],["$","meta","20",{"name":"twitter:description","content":"64 transparent bonding curve experiments. 21 chains. The leaderboard tracks them all, live and on-chain. Long live the PUNZIs!"}],["$","meta","21",{"name":"twitter:image","content":"https://punzi.xyz/social/social-hero.jpg"}],["$","link","22",{"rel":"icon","href":"/icon.png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L1c","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$e"}},"a":"$@1e","u":"$@1f","b":"7cdff18"}
+16:null
+1f:true
+e:300
+e:C
+1e:0
+c:"$undefined"
+1d:"$undefined"
+17:"$undefined"

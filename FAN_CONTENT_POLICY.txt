@@ -1,0 +1,123 @@
+PUNZI FAN CONTENT POLICY
+========================
+
+SHORT VERSION
+
+Make things, and sell them if you like. T-shirts, flags, stickers, plush toys,
+dolls, memes, fan art, videos, songs, terrible Photoshops of the raccoon: go
+ahead. Just don't call them official, don't mint them, and don't pretend to be
+us.
+
+WHAT THIS IS
+------------
+
+The first-party art and sound and the PUNZI raccoon are licensed under
+CC BY-NC-ND 4.0 (see LICENSE, section 3). The NonCommercial and NoDerivatives
+terms in that licence would, read strictly, prohibit fan art, memes, and fan
+merchandise. That is not the intention, so this document grants a broader
+permission on top of it.
+
+This is a permission, not a licence. It is granted freely, it can be revoked,
+and it does not transfer ownership of anything. Where this document and LICENSE
+section 3 or 4 appear to disagree about fan works, this document is the more
+permissive of the two and governs your fan work.
+
+It covers the PUNZI name, the raccoon and the other PUNZI characters, the PUNZI
+world, and PUNZI art and sound. The code, the whitepaper, and the PUNZI Papers
+keep their own terms (see LICENSE, sections 1 and 2).
+
+WHAT YOU MAY DO
+---------------
+
+Without asking first, whether you give your work away or sell it:
+
+- Memes, fan art, drawings, paintings, pixel art, sculptures, embroidery —
+  original works featuring the raccoon or the PUNZI world.
+- Merchandise: t-shirts, hoodies, hats, flags, posters, prints, stickers, mugs,
+  plush toys, dolls, figures, and anything else you make, using the PUNZI
+  artwork or your own designs.
+- Videos, animations, music, songs, remixes, covers, voiceovers.
+- Streams and let's-plays, including on monetised channels.
+- Explainers, tutorials, wikis, commentary, and criticism, including
+  criticism of the project, which is explicitly welcome.
+- Cosplay, costumes, and props.
+- Community assets — emotes, stickers, avatars, banners for community
+  spaces.
+
+You may show the PUNZI name and the raccoon on what you make, sell it in your
+own shop or on any marketplace, and have a printer or maker produce it for you.
+What you earn is yours; nothing is owed to PUNZI.
+
+Some PUNZI artwork shows other projects' logos, such as those of tokens and
+networks. All rights in those logos are reserved by their respective owners,
+and this permission does not cover them.
+
+Attribution is appreciated but not required for memes. For substantial works, a
+credit such as "PUNZI WARS fan art" is the polite thing to do.
+
+WHAT YOU MAY NOT DO
+-------------------
+
+These are the actual limits, and the first two are the ones that matter most.
+
+1. No NFTs, no tokens, no on-chain issuance. Do not mint fan works as NFTs. Do
+   not launch a token, coin, ticker, or on-chain asset using PUNZI branding,
+   the raccoon, or any part of the PUNZI world. Do not use fan works to promote
+   any such thing. This is the one we will act on, because it is the one that
+   costs other people money.
+
+2. Not official, and no pretending to be us. Do not label, advertise, or
+   present your work, your shop, or your brand as official, or as sponsored,
+   licensed, approved, or endorsed by PUNZI, and do not suggest that PUNZI made
+   it or is behind it. Do not use PUNZI™, PUNZI WARS™, or the raccoon as the
+   name or logo of a project, protocol, token, or ticker, or of any app or
+   service that holds, trades, or connects to tokens or wallets, or in any way
+   that makes a website, shop, or group look like PUNZI itself. Naming an item,
+   a merchandise line or shop, a fan community, or a fan site after what it is
+   about, such as a "PUNZI raccoon plush", a "PUNZI WARS t-shirt", a "PUNZI fan
+   shop", or a "PUNZI fan wiki", is fine, as long as it does not look official.
+
+3. Nothing unlawful or sexually explicit. No content that is unlawful,
+   defamatory, harassing, or sexually explicit, and nothing that associates
+   PUNZI with any of it.
+
+4. Do not modify the contracts or the app and call it PUNZI. That is a code
+   question, not a fan-art question. See LICENSE, section 1.
+
+THE LEGAL PART, KEPT SHORT
+--------------------------
+
+- PUNZI™ and PUNZI WARS™ remain trademarks of Charu Punjani. The
+  PUNZI raccoon and the first-party art and sound remain copyright works of
+  Charu Punjani. This permission grants you no ownership in any of them, and
+  your fan work does not make you a co-owner of the underlying characters or
+  marks.
+- This permission lets your fan works show PUNZI™, PUNZI WARS™, and the
+  raccoon, including fan works you sell, and lets fan works, shops,
+  communities, and sites be named as rule 2 allows, within the limits above. It
+  grants no other right in the marks.
+- You own what you create (your drawing is yours), but that ownership does not
+  extend to the PUNZI elements it depicts, and it does not let you license
+  those elements to anyone else. A printer, maker, or shop that produces or
+  sells your work for you is fine.
+- This permission is revocable at any time, generally or in a specific case.
+  Revocation is not a claim that you did anything wrong.
+- Nothing here waives any right. See LICENSE, section 7.
+- Nothing here restricts fair use, fair dealing, parody, or equivalent rights you
+  already have under applicable law. If you are within those rights, you do not
+  need this permission at all.
+
+IF IN DOUBT
+-----------
+
+If your idea is obviously fan work, is not presented as official, and is not a
+token, it is almost certainly fine, whether or not you sell it, and you do not
+need to ask.
+
+If you are unsure, or you want to do something this policy does not cover, ask
+first:
+
+    charu.punjani@proton.me
+
+To report impersonation, a copycat project, or someone minting PUNZI artwork,
+please send to the same address.

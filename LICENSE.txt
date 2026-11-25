@@ -1,0 +1,382 @@
+===============================================================================
+PUNZI - License and Intellectual Property Notice
+===============================================================================
+
+Copyright (c) 2026 Charu Punjani. All rights reserved.
+
+This project is a multi-artifact work. Different components are licensed under
+different terms, as set out below. Where a file does not carry its own license
+header, the terms applicable to its artifact class apply.
+
+Third-party components vendored into this repository are NOT covered by the
+grants below and remain under their own licenses. See THIRD_PARTY_NOTICES.txt.
+
+-------------------------------------------------------------------------------
+1. SOFTWARE CODE (Business Source License 1.1)
+-------------------------------------------------------------------------------
+
+Except for embedded works specifically identified below, all first-party
+Solidity smart-contract source (src/**/*.sol), executable TypeScript and
+JavaScript application code and structure (dapp/src/**), build and deployment
+scripts, and first-party configuration files are licensed under the Business
+Source License 1.1, reproduced in full below. Whitepaper expression embedded in
+dapp/src/app/whitepaper/page.tsx is governed by section 2; executable scaffolding
+for that route remains governed by this section. PUNZI Papers essay text embedded
+in dapp/src/content/papers/papers.data.ts is governed by section 2; executable
+application structure in that file remains governed by this section.
+
+PLAIN-LANGUAGE SUMMARY (not a substitute for the terms):
+
+  - You may READ, COPY, MODIFY, and REDISTRIBUTE the source freely.
+  - You may USE it for any NON-COMMERCIAL purpose - personal use, private
+    study, academic and scientific research, teaching, journalism, criticism,
+    commentary, and fan works.
+  - USING THE DEPLOYED PUNZI CONTRACTS IS NOT RESTRICTED BY THIS LICENSE AT
+    ALL. Trading, integrating, building on top of the live contracts, and doing
+    so commercially, are all outside the scope of this License. This License
+    governs the SOURCE CODE, not your use of the deployed protocol.
+  - EXCHANGES, WALLETS, AGGREGATORS, AND OTHER SERVICES may use the code,
+    commercially too, to list, quote, route to, display, or otherwise integrate
+    with the deployed PUNZI contracts (Additional Use Grant 3), including
+    through contracts that call, route to, quote, price, or wrap them. That
+    grant does not cover deploying a copy or modified version of the PUNZI
+    contracts, or offering a copy of PUNZI itself.
+  - You may RUN YOUR OWN COPY of the web application for your own use.
+  - You may NOT take this code into a similar or competing product or service
+    offered to third parties without a separate commercial license.
+
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Business Source License 1.1
+
+License text copyright © 2024 MariaDB plc, All Rights Reserved.
+"Business Source License" is a trademark of MariaDB plc.
+
+-----------------------------------------------------------------------------
+
+Parameters
+
+Licensor:             Charu Punjani
+
+Licensed Work:        PUNZI (also published as PUNZI WARS) - the first-party
+                      Solidity contract sources, the web application, and the
+                      first-party scripts contained in this repository.
+                      The Licensed Work is (c) 2026 Charu Punjani.
+
+                      For the avoidance of doubt, the Licensed Work does NOT
+                      include third-party components vendored into this
+                      repository, which remain under their own licenses. See
+                      THIRD_PARTY_NOTICES.txt.
+
+Additional Use Grant: 1. NON-COMMERCIAL USE. You may use, copy, modify, and
+                      create derivative works of the Licensed Work for any
+                      non-commercial purpose, including personal use, private
+                      study, academic and scientific research, teaching,
+                      journalism, criticism, commentary, and the creation of
+                      fan works.
+
+                      2. USE OF THE DEPLOYED CONTRACTS IS NOT RESTRICTED.
+                      Nothing in this License restricts any person from
+                      interacting with the PUNZI contracts deployed on any
+                      public blockchain, for any purpose, commercial or
+                      otherwise, including trading, integrating, indexing,
+                      analysing, or building applications that call them.
+                      Those contracts are immutable and ownerless. This
+                      License governs the source code, not the deployed
+                      protocol.
+
+                      3. INTEGRATION. You may use, copy, and modify the
+                      Licensed Work, or any part of it (including its
+                      interfaces, ABIs, quoting and pricing logic, and contract
+                      address lists), in any product or service, commercial or
+                      otherwise, to list, quote, price, route to, display,
+                      index, analyse, or otherwise integrate with or provide
+                      access to the PUNZI contracts listed in the
+                      addresses.json manifest published through the canonical
+                      project sources for the applicable PUNZI release.
+                      Deploying contracts that call, route to, quote, price, or
+                      wrap those contracts is within this grant, and listing
+                      and trading the PUNZI tokens themselves, on any exchange,
+                      always is. This grant does not cover deploying a copy or
+                      a modified version of the PUNZI contracts, or offering a
+                      copy of PUNZI itself, such as a token or bonding-curve
+                      market built on the Licensed Work's mechanics. This
+                      clause licenses only the Software Code governed by this
+                      section; it does not enlarge the separate rights in
+                      whitepaper, research, artwork, sound, mascot, or
+                      marketing content governed by sections 2-4.
+
+                      4. Production use of the Licensed Work, or of a work
+                      derived from it, in any other product or service offered
+                      to third parties, is not granted here and requires a
+                      separate commercial license.
+
+Change Date:          2030
+
+                      The fourth anniversary of publication at launch (BUSL's
+                      maximum). Note that the Terms below convert this License
+                      independently on the fourth anniversary of first public
+                      distribution in any event, whichever date comes first.
+
+Change License:       GPL-2.0-or-later
+
+For information about alternative licensing arrangements for the Licensed
+Work, see section 8 (CONTACT) of this file.
+
+-----------------------------------------------------------------------------
+
+Terms
+
+The Licensor hereby grants you the right to copy, modify, create derivative
+works, redistribute, and make non-production use of the Licensed Work. The
+Licensor may make an Additional Use Grant, above, permitting limited
+production use.
+
+Effective on the Change Date, or the fourth anniversary of the first publicly
+available distribution of a specific version of the Licensed Work under this
+License, whichever comes first, the Licensor hereby grants you rights under
+the terms of the Change License, and the rights granted in the paragraph
+above terminate.
+
+If your use of the Licensed Work does not comply with the requirements
+currently in effect as described in this License, you must purchase a
+commercial license from the Licensor, its affiliated entities, or authorized
+resellers, or you must refrain from using the Licensed Work.
+
+All copies of the original and modified Licensed Work, and derivative works
+of the Licensed Work, are subject to this License. This License applies
+separately for each version of the Licensed Work and the Change Date may vary
+for each version of the Licensed Work released by Licensor.
+
+You must conspicuously display this License on each original or modified copy
+of the Licensed Work. If you receive the Licensed Work in original or
+modified form from a third party, the terms and conditions set forth in this
+License apply to your use of that work.
+
+Any use of the Licensed Work in violation of this License will automatically
+terminate your rights under this License for the current and all other
+versions of the Licensed Work.
+
+This License does not grant you any right in any trademark or logo of
+Licensor or its affiliates (provided that you may use a trademark or logo of
+Licensor as expressly required by this License).
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSED WORK IS PROVIDED ON
+AN "AS IS" BASIS. LICENSOR HEREBY DISCLAIMS ALL WARRANTIES AND CONDITIONS,
+EXPRESS OR IMPLIED, INCLUDING (WITHOUT LIMITATION) WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND
+TITLE.
+
+MariaDB hereby grants you permission to use this License's text to license
+your works, and to refer to it using the trademark "Business Source License",
+as long as you comply with the Covenants of Licensor below.
+
+Covenants of Licensor
+
+In consideration of the right to use this License's text and the "Business
+Source License" name and trademark, Licensor covenants to MariaDB, and to all
+other recipients of the licensed work to be provided by Licensor:
+
+1. To specify as the Change License the GPL Version 2.0 or any later version,
+   or a license that is compatible with GPL Version 2.0 or a later version,
+   where "compatible" means that software provided under the Change License
+   can be included in a program with software provided under GPL Version 2.0
+   or a later version. Licensor may specify additional Change Licenses without
+   limitation.
+
+2. To either: (a) specify an additional grant of rights to use that does not
+   impose any additional restriction on the right granted in this License, as
+   the Additional Use Grant; or (b) insert the text "None".
+
+3. To specify a Change Date.
+
+4. Not to modify this License in any other way.
+
+Notice
+
+The Business Source License (this document, or the "License") is not an Open
+Source license. However, the Licensed Work will eventually be made available
+under an Open Source License, as stated in this License.
+
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Fee-enforcement note: the sixty-four PUNZI contracts deployed on launch day
+are immutable and their fee logic is hard-coded into contract bytecode.
+Ownership of those contracts is renounced on launch day. No party, including
+the copyright holder, can change, raise, or reconfigure the fee rate on those
+sixty-four instances after launch.
+
+-------------------------------------------------------------------------------
+2. WHITEPAPER AND THE PUNZI PAPERS (CC BY-NC 4.0)
+-------------------------------------------------------------------------------
+
+The expressive content of PUNZI_Whitepaper.html, PUNZI_Whitepaper.pdf, the
+on-site /whitepaper route, and the PUNZI Papers essays (dapp/public/papers/*.pdf
+and the essay text in dapp/src/content/papers/papers.data.ts) is licensed under:
+
+    Creative Commons Attribution-NonCommercial 4.0 International
+    (CC BY-NC 4.0)
+    https://creativecommons.org/licenses/by-nc/4.0/
+
+In plain terms: you may copy, redistribute, adapt, remix, translate, summarise,
+and build upon the whitepaper and the essays in any medium for any
+NON-COMMERCIAL purpose, provided you credit Charu Punjani. Excerpts,
+quotations, translations, academic analysis, criticism, commentary, and
+teaching use are all permitted.
+
+Commercial use of the whitepaper, the essays, or works adapted from them
+requires prior written permission.
+
+The executable code, route logic, styling, and application scaffolding that
+render the on-site /whitepaper route remain Software Code governed by
+section 1. This mixed-artifact boundary does not change the CC BY-NC 4.0 terms
+for the expressive content of the whitepaper and the essays.
+
+The PUNZI(TM) trademarks (section 5) are not granted by this license. You may
+write your own paper informed by PUNZI's, but you may not name your project
+PUNZI or hold it out as the PUNZI project.
+
+-------------------------------------------------------------------------------
+3. ARTWORK, SOUND, AND MASCOT (CC BY-NC-ND 4.0, plus the Fan Content Policy)
+-------------------------------------------------------------------------------
+
+All first-party illustrations, visual assets, and sound
+(dapp/public/raccoon/**, dapp/public/social/**, the game art in
+dapp/public/game/*.png, hero imagery), and the PUNZI raccoon mascot character
+are licensed under:
+
+    Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+    International (CC BY-NC-ND 4.0)
+    https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+That is the baseline grant: share the works unmodified, non-commercially, with
+attribution.
+
+SEPARATE APP-COPY DISPLAY PERMISSION. Covered visual assets and sound may be
+included, displayed, and played unmodified, solely as integrated parts of an
+unmodified copy of the web application that section 1 permits, such as a copy
+you run for your own use.
+This permission does not allow extraction, modification, merchandising,
+standalone distribution, or any other separate use of those assets; fan works
+are covered separately, below. The attribution requirement continues to apply.
+
+FAN WORKS ARE SEPARATELY AND EXPRESSLY PERMITTED. The NonCommercial and
+NoDerivatives terms above would otherwise prohibit fan art, memes, remixes, and
+fan merchandise, which is not the intention. A broader, revocable permission
+for fan works, including fan works made for sale, is granted by
+FAN_CONTENT_POLICY.txt in this repository. It does not permit NFTs or tokens,
+or presenting a fan work as official or as sponsored or endorsed by PUNZI. Read
+that file before assuming a fan work is prohibited - it very probably is not.
+
+Rationale for the baseline restriction: the PUNZI raccoon is brand identity.
+
+THIRD-PARTY LOGOS EXCLUDED. Token, protocol, network, and other third-party
+identity marks, whether under dapp/public/logos/**, dapp/public/networks/** or
+dapp/public/wallets/**, or shown inside PUNZI artwork, are not PUNZI artwork
+and are not covered by this section, by FAN_CONTENT_POLICY.txt, or by any
+other PUNZI license grant or permission. Rights in those marks remain with
+their respective owners. See THIRD_PARTY_NOTICES.txt.
+
+-------------------------------------------------------------------------------
+4. MARKETING CONTENT (All Rights Reserved)
+-------------------------------------------------------------------------------
+
+Press releases, social-media copy, long-form articles, podcast scripts, ad
+creative, and all other marketing artifacts are:
+
+    All Rights Reserved
+
+No license is granted for their re-use, reproduction, adaptation, or
+derivative creation without prior written permission. Separately,
+FAN_CONTENT_POLICY.txt permits fan works to use the PUNZI art and characters
+that appear in marketing content. Nothing in this section restricts fair use,
+fair dealing, or equivalent rights under applicable law.
+
+The PUNZI Papers essays are licensed under section 2, not this section.
+
+-------------------------------------------------------------------------------
+5. TRADEMARKS
+-------------------------------------------------------------------------------
+
+PUNZI(TM) and PUNZI WARS(TM) are trademarks of Charu Punjani.
+All rights reserved. No license granted anywhere in this file
+grants any right to use these marks.
+
+Any use of PUNZI(TM) or PUNZI WARS(TM) in commerce, or in a manner suggesting
+endorsement, affiliation, or sponsorship, requires prior written permission.
+Separately, FAN_CONTENT_POLICY.txt permits fan works, including fan works
+offered for sale, to show these marks, and fan works, shops, communities, and
+sites to be named as that policy allows, within that policy's limits; a fan
+work may never suggest endorsement, affiliation, or sponsorship.
+
+Nominative fair use - identifying the project by its name in editorial,
+informational, journalistic, academic, technical, or comparative contexts,
+including technical documentation that refers to the original PUNZI contracts
+by name, fair comparison between projects, and exchanges, wallets, aggregators,
+and data services using the names and symbols of the PUNZI tokens to list,
+quote, display, and trade those tokens - is unaffected by this notice.
+
+Except as FAN_CONTENT_POLICY.txt allows, derivative or competing projects must
+not use the PUNZI(TM) or PUNZI WARS(TM) name.
+
+-------------------------------------------------------------------------------
+6. CONTRIBUTIONS
+-------------------------------------------------------------------------------
+
+This project is a walk-away deployment. No external contributions are
+solicited.
+
+If you nonetheless submit any code, content, documentation, or other material
+to the project or its maintainers through any channel, then to the fullest
+extent permitted by applicable law you hereby grant the Licensor a perpetual,
+worldwide, non-exclusive, royalty-free, irrevocable, sublicensable license to
+reproduce, prepare derivative works of, publicly display, publicly perform,
+distribute, and otherwise exploit that material, in whole or in part, under
+any license terms the Licensor selects, including terms different from those
+in this file and including commercial terms. You represent that you have the
+right to grant that license. Submitted material may be incorporated, modified,
+relicensed, or discarded without further notice or obligation.
+
+-------------------------------------------------------------------------------
+7. RESERVATION OF RIGHTS; NO WAIVER
+-------------------------------------------------------------------------------
+
+All rights not expressly granted in this file are reserved.
+
+No failure or delay by the Licensor in exercising or enforcing any right or
+provision of this file operates as a waiver of that right or provision, or of
+any other. No single or partial exercise of any right precludes any further
+exercise of it or of any other right. A waiver is effective only if made in
+writing and signed by the Licensor, and applies only to the specific instance
+and purpose for which it is given.
+
+The Licensor's tolerance of, or failure to act against, any non-compliant use
+by any person at any time does not license that use, does not license any
+other use, and does not diminish any right or remedy in respect of that use or
+any other.
+
+-------------------------------------------------------------------------------
+8. CONTACT
+-------------------------------------------------------------------------------
+
+For matters relating to the intellectual property covered by this file -
+including trademark licensing, artwork, sound, or mascot permission requests,
+commercial-license enquiries, and anti-impersonation or copycat reports:
+
+    charu.punjani@proton.me
+
+Note on commercial licenses: the Business Source License in section 1
+contemplates purchasing a commercial license. No commercial license is
+presently offered for the Licensed Work. Production use outside the Additional
+Use Grant is therefore not available at this time, whether or not a request is
+made. This may change; nothing here obliges the Licensor to grant, decline, or
+respond to any enquiry.
+
+Using the DEPLOYED contracts requires no permission and no contact - see
+section 1, Additional Use Grant, clause 2.
+
+===============================================================================
+Required Notice: Copyright (c) 2026 Charu Punjani.
+Licensed Work is (c) 2026 Charu Punjani, licensed under the Business Source
+License 1.1. See section 1.
+===============================================================================

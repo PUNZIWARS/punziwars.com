@@ -1,2 +1,6 @@
+# 🦝 64 curves. 64 cryptos. 21 chains. The pun is very much intended.
+# Humans, see /humans.txt
 User-agent: *
 Allow: /
+
+Sitemap: https://punzi.xyz/sitemap.xml
