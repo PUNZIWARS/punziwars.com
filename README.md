@@ -8,4 +8,4 @@ See `LICENSE`.
 
 ## Contact
 
-For licensing or IP-related inquiries: `charu.punjani@proton.me`
+For licensing or IP-related inquiries: `team@punzi.xyz`

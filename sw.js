@@ -16,7 +16,7 @@
 // identity of the final export, so any change to the export gives new cache names; activation
 // deletes old caches. In development the placeholder remains, and the fallback below gives
 // each page load a fresh tag.
-var BUILD_TAG = '9270fcda9948f1e38aed7015a6d5489cbf7a945ec955256c043a6c184e0369db'
+var BUILD_TAG = '252c9ab7499722546d7f338c37daa14482a5405cfd2a5ddd1d5aa54219d9cba4'
 // Split, so the file holds the placeholder only once and the build changes only BUILD_TAG.
 if (BUILD_TAG === '__PUNZI_' + 'BUILD_HASH__') {
   // In development the registrar appends ?v=<per-load value>.

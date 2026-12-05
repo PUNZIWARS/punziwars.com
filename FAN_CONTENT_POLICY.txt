@@ -117,7 +117,7 @@ need to ask.
 If you are unsure, or you want to do something this policy does not cover, ask
 first:
 
-    charu.punjani@proton.me
+    team@punzi.xyz
 
 To report impersonation, a copycat project, or someone minting PUNZI artwork,
 please send to the same address.

@@ -3,7 +3,7 @@
 #
 # Policy, Encryption and Acknowledgments are left out until each has a page or key to point to.
 
-Contact: mailto:charu.punjani@proton.me
+Contact: mailto:team@punzi.xyz
 
 # This copy is immutable and cannot renew its own expiry date, so the date is set far ahead.
 Expires: 9999-12-31T00:00:00.000Z
